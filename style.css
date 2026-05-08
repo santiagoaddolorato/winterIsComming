@@ -12,6 +12,10 @@
   padding: 0;
   box-sizing: border-box;
 }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
 .navbar {
   height: 80px;
   background-color: var(--dark-blue);
@@ -35,6 +39,9 @@
   width: 100%;
   max-width: 150px;
   min-width: 65px;
+}
+#toggle-menu {
+  display: none;
 }
 .menu {
   height: 100%;
@@ -170,6 +177,7 @@
   background: url(./Img/img_cielo.jfif) no-repeat center/cover;
   position: relative;
   background-attachment: fixed;
+  min-height: 100vh;
 }
 .beneficios__section::before {
   content: "";
@@ -228,6 +236,7 @@
 .contact__section {
   background-color: var(--dark-blue);
   padding: 100px var(--padding);
+  min-height: 100vh;
 }
 .contact__formContainer {
   display: grid;
@@ -309,16 +318,42 @@
 @media screen and (max-width: 768px) {
   .menu {
     display: none;
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    background: var(--dark-blue);
+    z-index: 20;
+    height: auto;
   }
+
+  .menu ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+    margin: 0;
+    gap: 20px;
+    background-color: var(--dark-blue);
+    height: auto;
+  }
+
+  #toggle-menu:checked ~ .menu {
+    display: block;
+  }
+
   .menu__mobile {
     display: block;
   }
+
   .hero__section-text h1 {
     font-size: 4em;
   }
+
   .contact__formContainer {
     grid-template-columns: 1fr;
   }
+
   .bars-menu {
     display: flex;
     flex-direction: column;
