@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Landing Linda</title>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="./Img/logo.png" alt="logoNucba" />
+      </div>
+      <div class="menu">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#beneficios">Beneficios</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="menu__mobile">
+        <div class="bars-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero__section" id="inicio">
+      <div class="hero__section-text">
+        <h1>Bienvenidos <span>al himalaya</span></h1>
+      </div>
+      <div class="hero__section-more">
+        <p>Ver más</p>
+      </div>
+    </section>
+    <section class="about__section" id="about">
+      <div class="container">
+        <h2 class="section__title blueTitle"><span>Quiénes</span> somos</h2>
+        <p>
+          Somos la banda de invierno que encuentra música en el aire gélido.
+          Mientras el mundo busca el sol, nosotros preferimos la calma de los
+          días grises, el café humeante y esa energía única que solo nace cuando
+          el termómetro baja.
+        </p>
+      </div>
+    </section>
+
+    <section class="beneficios__section" id="beneficios">
+      <div class="container">
+        <h2 class="section__title blueTitle"><span>Beneficios</span></h2>
+        <div class="beneficios__cardContainer">
+          <article class="beneficios__card-grid">
+            <div class="beneficios__card-img">
+              <img src="./Img/muñecoDeNieve.png" alt="Monigote de Nieve" />
+            </div>
+            <div class="beneficios__card-text">
+              <h3>Podes usar un sombrero en la cabeza</h3>
+            </div>
+          </article>
+          <article class="beneficios__card-grid">
+            <div class="beneficios__card-img">
+              <img src="./Img/cafeCaliente.png" alt="Café Caliente" />
+            </div>
+            <div class="beneficios__card-text">
+              <h3>El café es más rico</h3>
+            </div>
+          </article>
+          <article class="beneficios__card-grid">
+            <div class="beneficios__card-img">
+              <img src="./Img/esquimalFeliz.png" alt="Esquimal Feliz" />
+            </div>
+            <div class="beneficios__card-text">
+              <h3>Somos más felices :)</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact__section" id="contact">
+      <div class="container">
+        <h2 class="section__title whiteTitle">
+          ¡Sumate al <span>#teaminvierno</span>!
+        </h2>
+        <div class="contact__formContainer">
+          <div class="contact__formContainer-img">
+            <img src="./Img/sullivanUnivercitypgn.png" alt="gatito" />
+          </div>
+          <div class="contact__formContainer-form">
+            <form action="">
+              <div class="form__item">
+                <label for="name">Nombre</label>
+                <input type="text" name="name" id="name" />
+              </div>
+              <div class="form__item">
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email" />
+              </div>
+              <div class="form__item">
+                <label for="telefono">Teléfono</label>
+                <input type="text" name="telefono" id="telefono" />
+              </div>
+              <button type="submit">Enviar</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
